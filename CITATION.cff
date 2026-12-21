@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Если вы ссылаетесь на этот проект, используйте приведённые ниже данные."
+title: "USBDRIVE (OFF/ON) — блокировка USB-накопителей для Windows"
+abstract: "Приложение для Windows 10/11 из графического интерфейса (C# WinForms) и службы Windows (SYSTEM), которое блокирует только устройства хранения USB (флешки, карты памяти, внешние диски) через реестровые политики и отключение устройств, не затрагивая мыши, клавиатуры, камеры и принтеры."
+type: software
+authors:
+  - name: "Zverandr"
+    alias: "Zverandr"
+    website: "https://github.com/Zverandr"
+version: "1.0.0"
+date-released: "2026-12-21"
+repository-code: "https://github.com/Zverandr/usbguard"
+keywords:
+  - "usb"
+  - "security"
+  - "windows"
+  - "csharp"
+  - "winforms"
+  - "windows-service"
+  - "group-policy"

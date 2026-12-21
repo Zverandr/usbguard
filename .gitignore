@@ -1,0 +1,9 @@
+# Результат сборки (собирается build.bat)
+UsbGuard.exe
+bin/
+obj/
+
+# Служебное
+*.tmp
+*.log
+Thumbs.db
